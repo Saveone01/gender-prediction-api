@@ -1,0 +1,9 @@
+[project]
+name = "gender-prediction-api"
+version = "0.1.0"
+dependencies = [
+    "flask",
+    "joblib",
+    "scikit-learn",
+    "pandas"
+]
